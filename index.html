@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abdullatif Pirzada – Cybersecurity Portfolio</title>
+  <style>
+    :root {
+      --primary: #2e86c1;
+      --bg: #f4f6f8;
+      --text: #222;
+      --card-bg: #fff;
+    }
+    [data-theme="dark"] {
+      --primary: #4aa3ff;
+      --bg: #121212;
+      --text: #f4f4f4;
+      --card-bg: #1e1e1e;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--text);
+      transition: all 0.3s ease;
+    }
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 0.5rem;
+      text-decoration: none;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+      background: var(--card-bg);
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    h2 {
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+      color: var(--primary);
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+    li {
+      margin-bottom: 0.5rem;
+    }
+    .resume-links a {
+      display: inline-block;
+      margin: 0.5rem;
+      padding: 0.5rem 1rem;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      border-radius: 6px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+    .resume-links a:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 0.5rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      background: var(--card-bg);
+      color: var(--text);
+    }
+    form button {
+      background: var(--primary);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    form button:hover {
+      background: #1f5f8a;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: #ddd;
+      margin-top: 2rem;
+    }
+    .theme-toggle {
+      position: absolute;
+      top: 1rem;
+      right: 1rem;
+      background: #fff;
+      border: none;
+      border-radius: 20px;
+      padding: 0.5rem 1rem;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      header h1 { font-size: 2rem; }
+      nav { display: flex; flex-wrap: wrap; justify-content: center; }
+      nav a { margin: 0.3rem; }
+      section { padding: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <button class="theme-toggle" onclick="toggleTheme()">🌙 Dark Mode</button>
+    <h1>Abdullatif Pirzada</h1>
+    <p>Cybersecurity Professional | BSc Computer Science</p>
+    <nav>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="summary">
+    <h2>Professional Summary</h2>
+    <p>
+      Motivated cybersecurity professional with a strong foundation in security operations, threat analysis, and incident response. 
+      Completed the Google Cybersecurity Professional Certificate on Coursera, gaining hands-on experience with SIEM, Linux, SQL, and network monitoring. 
+      Holds a BSc in Computer Science from Shah Abdul Latif University (2025) and training in Cisco Networking Basics.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>Technical Skills</h2>
+    <ul>
+      <li>Security Tools: SIEM (Splunk, Chronicle), Wireshark, Suricata</li>
+      <li>Networking: TCP/IP, DNS, VPN, Firewalls, Network Security Monitoring</li>
+      <li>Systems: Linux, Windows Administration</li>
+      <li>Databases & Scripting: SQL, Python basics</li>
+      <li>Cybersecurity Practices: Threat modeling, Vulnerability assessment, Incident response</li>
+    </ul>
+  </section>
+
+  <section id="education">
+    <h2>Education & Certifications</h2>
+    <ul>
+      <li>BSc in Computer Science – Shah Abdul Latif University, 2025</li>
+      <li>Google Cybersecurity Professional Certificate – Coursera, 2025</li>
+      <li>Cisco Networking Basics – Online Platform, 2025</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects & Hands-On Experience</h2>
+    <ul>
+      <li>Incident Response Lab – Investigated mock incidents using SIEM tools, created reports.</li>
+      <li>Log Analysis – Analyzed Linux system and SQL logs to detect anomalies.</li>
+      <li>Network Security Monitoring – Configured Suricata and Wireshark to analyze traffic.</li>
+      <li>Vulnerability Management – Conducted scans and recommended mitigations.</li>
+    </ul>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <div class="resume-links">
+      <a href="Abdullatif_Pirzada_Cybersecurity_Resume.docx">Download ATS Resume (.docx)</a>
+      <a href="Abdullatif_Pirzada_Cybersecurity_Resume.pdf">Download ATS Resume (.pdf)</a>
+      <a href="Abdullatif_Pirzada_Modern_Resume.pdf">Download Modern Resume (.pdf)</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Abdullatif Pirzada | Cybersecurity Portfolio</p>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      const body = document.body;
+      const btn = document.querySelector('.theme-toggle');
+      if (body.getAttribute('data-theme') === 'dark') {
+        body.removeAttribute('data-theme');
+        btn.textContent = '🌙 Dark Mode';
+      } else {
+        body.setAttribute('data-theme', 'dark');
+        btn.textContent = '☀️ Light Mode';
+      }
+    }
+  </script>
+</body>
+</html>
